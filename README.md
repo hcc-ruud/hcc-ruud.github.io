@@ -20,8 +20,3 @@ Meer hierover op de
 | slapen  | 6 uur   | 8 uur   |
 | eten    | 2 uur   | 2 uur   |
 | werken  | 8 uur   | 4 uur   |
-
-```mermaid
-graph TD;
-  slapen-->eten-->werken-->slapen;
-```
