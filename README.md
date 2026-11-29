@@ -23,5 +23,5 @@ Meer hierover op de
 
 ```mermaid
 graph TD;
-slapen-->eten-->werken-->slapen;
+  slapen-->eten-->werken-->slapen;
 ```
